@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Vault fill test - page A</title>
+<style>body{font-family:system-ui,sans-serif;max-width:420px;margin:60px auto;padding:0 16px}label{display:block;margin-top:14px;font-size:14px}input{width:100%;padding:8px;margin-top:4px;font-size:15px}button{margin-top:18px;padding:8px 18px;font-size:15px}</style>
+</head>
+<body>
+<h1>Vault fill test &mdash; page A</h1>
+<p>Dummy login form used for a password-manager autofill check. Nothing is sent anywhere; the form does not submit.</p>
+<form id="f" action="#" method="post" onsubmit="document.getElementById('out').textContent='submitted (nothing was sent)';return false;">
+  <label for="username">Username or email</label>
+  <input id="username" name="username" type="text" autocomplete="username">
+  <label for="password">Password</label>
+  <input id="password" name="password" type="password" autocomplete="current-password">
+  <button type="submit">Sign in</button>
+</form>
+<p id="out"></p>
+</body>
+</html>
